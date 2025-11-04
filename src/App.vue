@@ -1,11 +1,14 @@
 <script setup>
-
+import presupuesto from './components/presupuesto.vue';
 </script>
 
 <template>
   <div>
     <header>
       <h1>Planificador De Gastos</h1>
+      <div class="contenedor-header contenedor sombra">
+        <presupuesto/>
+      </div>
     </header>
   </div>
 </template>
@@ -55,5 +58,23 @@ header h1 {
   margin: 0; 
   color:  var(--blanco);
   text-align: center;
+}
+.contenedor{
+  width: 90%;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.contenedor-header{
+  margin-top: -5rem;
+  transform: translateY(5rem);
+  padding: 5rem;
+}
+
+.sombra{
+box-shadow: -6px 4px 29px 15px rgba(0,0,0,0.1);
+background-color: var(--blanco);
+border-radius: 1.2rem;
+padding: 5rem;
 }
 </style>
